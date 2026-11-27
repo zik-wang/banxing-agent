@@ -1,0 +1,8 @@
+node_modules/
+.local-runtime/
+config.local.json
+plugin/cordis.patch.yml
+.venv/
+__pycache__/
+*.pyc
+*.log

@@ -1,0 +1,15 @@
+{
+  "name": "banxing-dsh-integration",
+  "version": "0.1.19",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "docx": "9.11.0"
+  }
+}

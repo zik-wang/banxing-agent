@@ -1,0 +1,10 @@
+{
+  "networkMode": "intranet",
+  "baseURL": "http://127.0.0.1:8000/v1",
+  "model": "qwen3.8-27b-fp8",
+  "apiKeyEnv": "BANXING_DSH_MODEL_KEY",
+  "contextWindow": 131072,
+  "reasoningEffort": "xhigh",
+  "python": "python",
+  "dataDirectory": ".local-runtime"
+}
